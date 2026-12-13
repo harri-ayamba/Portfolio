@@ -1,5 +1,11 @@
+
 .skill-grid {
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  align-items: stretch;
+}
+
+.skill-card {
+  min-width: 0;
 }
 
 .skill-card ul {
@@ -14,10 +20,19 @@
   gap: 8px;
   align-items: flex-start;
   color: var(--muted);
+  line-height: 1.6;
+  overflow-wrap: break-word;
 }
 
 .skill-card li::before {
   content: "▹";
   color: var(--accent);
   margin-top: 1px;
+  flex-shrink: 0;
+}
+
+@media (max-width: 720px) {
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
 }
