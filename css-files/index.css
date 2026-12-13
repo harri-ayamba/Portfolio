@@ -1,5 +1,9 @@
+
+/* PROJECT GRID */
+
 .project-grid {
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  align-items: stretch;
 }
 
 .project-card {
@@ -7,10 +11,37 @@
   flex-direction: column;
   gap: 12px;
   min-height: 220px;
+  min-width: 0;
 }
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  width: fit-content;
+  margin-top: auto;
+  padding-top: 12px;
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.project-link:hover {
+  color: var(--accent-2);
+  text-decoration: underline;
+  transform: translateX(3px);
+}
+
+/* SKILLS GRID */
 
 .skill-grid {
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  align-items: stretch;
+}
+
+.skill-card {
+  min-width: 0;
 }
 
 .skill-card ul {
@@ -25,27 +56,21 @@
   gap: 8px;
   align-items: flex-start;
   color: var(--muted);
+  line-height: 1.6;
 }
 
 .skill-card li::before {
   content: "▹";
   color: var(--accent);
   margin-top: 1px;
+  flex-shrink: 0;
 }
 
-.project-link {
-  margin-top: auto;
-  color: var(--accent);
-  text-decoration: none;
-  font-weight: 600;
-}
-
-.project-link:hover {
-  text-decoration: underline;
-}
+/* HOMEPAGE CODE VISUAL */
 
 .hero-code {
   position: relative;
+  min-width: 0;
   border: 1px solid rgba(96, 165, 250, 0.25);
   border-radius: 22px;
   padding: 48px;
@@ -92,24 +117,51 @@
   letter-spacing: 0.5px;
 }
 
-.hero-code .hero-text {
-  position: relative;
-  z-index: 1;
-}
-
+.hero-code .hero-text,
 .hero-code .hero-visual {
   position: relative;
   z-index: 1;
 }
 
+/* TABLET */
+
 @media (max-width: 900px) {
   .hero-code {
-    padding: 36px 28px;
+    padding: 42px 28px;
   }
 }
 
+/* MOBILE */
+
 @media (max-width: 720px) {
+  .project-grid,
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+
   .hero-code {
-    padding: 32px 22px;
+    padding: 38px 22px 28px;
+  }
+
+  .hero-code::after {
+    right: 18px;
+    font-size: 0.7rem;
+  }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+  .project-card {
+    min-height: auto;
+  }
+
+  .hero-code {
+    padding: 38px 16px 24px;
+    border-radius: 16px;
+  }
+
+  .hero-code::before {
+    left: 16px;
   }
 }
