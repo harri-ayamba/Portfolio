@@ -1,82 +1,106 @@
-# Esuopi Harri-Noel Ayamba | Personal Portfolio
 
-Welcome to my personal portfolio repository. This project showcases my technical skills, projects, certifications, academic journey and professional interests in technology and cybersecurity.
+# Esuopi Harri-Noel Ayamba | Cybersecurity Portfolio
+
+Welcome to my personal portfolio repository. This project showcases my academic journey, technical foundations, programming projects, certifications and developing interests in cybersecurity.
 
 🌐 **Live Portfolio:** [Visit My Portfolio](https://harri-ayamba.github.io/Portfolio/)
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-I am a **Cybersecurity and Mathematical Cryptology student at the University of Bamenda, Cameroon**, with an initial background in software development.
+I am a **Cybersecurity and Mathematical Cryptology student at the University of Bamenda, Cameroon (Level 1).**
 
-My journey in technology started with an interest in building software, developing applications and solving problems through programming. This interest gradually led me toward cybersecurity and the importance of protecting the technologies we build.
+My journey in technology began with software development. My interest gradually expanded toward cybersecurity and understanding how to protect the applications and systems we build.
 
 I am currently developing my foundations in programming, computer networking, Linux, cybersecurity and mathematical cryptology.
 
-My long-term career direction is **Cloud and Application Security Engineering**, with particular interests in secure software development, application security, cloud infrastructure security and cryptographic systems.
+My long-term career direction is **Cloud and Application Security Engineering**, with particular interests in:
 
----
-
-## 🛠️ Technical Skills & Technologies
-
-**Programming and Web Development**
-- C Programming
-- HTML5
-- CSS3
-- JavaScript
-
-**Systems and Tools**
-- Linux
-- Git and GitHub
-
-**Technical Interests**
-- Cybersecurity
 - Application Security
 - Cloud Security
 - Secure Software Engineering
-- Computer Networking
+- Secure Coding
+- Cryptographic Systems
+
+---
+
+## Technical Foundations
+
+### Programming and Web Development
+- HTML5
+- CSS3
+- C Programming (Fundamentals)
+- JavaScript (Learning)
+
+### Systems and Tools
+- Linux
+- Kali Linux
+- Git and GitHub
+- Visual Studio Code
+
+### Networking and Security
+- Computer Networking Fundamentals
+- Cisco Packet Tracer
+- Cybersecurity Fundamentals
+- Secure Coding Concepts
+
+### Academic Foundations
 - Mathematical Cryptology
+- Linear Algebra
+- Programming Fundamentals
 
 ---
 
-## 📁 Portfolio Features
+## Projects
 
-- Responsive personal portfolio website
-- Professional introduction and academic background
-- Technical skills presentation
-- Projects showcase
-- Certifications section
-- Contact and professional networking links
+### Binary ⇄ Decimal Converter
+A web application for converting binary and decimal numbers.
 
----
+[Live Demo](https://harri-ayamba.github.io/binary-decimal-converter/)
 
-## 📄 Certifications
+### Number Conversion Hub
+A number conversion tool supporting Binary, Decimal, Hexadecimal, Octal and ASCII.
 
-- Cisco training/certification in HTML and CSS, with introductory JavaScript learning.
+[Live Demo](https://harri-ayamba.github.io/Number-Conversion-Hub-/)
 
----
+### Personal Portfolio
+A responsive personal portfolio built with HTML and CSS.
 
-## 🚀 Deployment
-
-This portfolio is built using HTML and CSS and hosted through **GitHub Pages**.
-
-**Live Website:** https://harri-ayamba.github.io/Portfolio/
+[Live Website](https://harri-ayamba.github.io/Portfolio/)
 
 ---
 
-## 📫 Connect With Me
+## Certifications and Training
+
+- Cisco Networking Academy — HTML and CSS training.
+- Cisco Networking Academy — Getting Started with Cisco Packet Tracer (only retain this entry if it matches your actual certificate).
+
+---
+
+## Deployment
+
+Built using HTML and CSS and hosted with GitHub Pages.
+
+---
+
+## Connect With Me
 
 - **LinkedIn:** [Professional Profile](https://www.linkedin.com/in/esuopi-harri-noel-ayamba-aa5b0139a/)
-- **GitHub:** [GitHub Profile](https://github.com/harri-ayamba)
+- **GitHub:** [harri-ayamba](https://github.com/harri-ayamba)
 - **Portfolio:** [Visit Website](https://harri-ayamba.github.io/Portfolio/)
 
 ---
 
-## 📌 Future Development
+## Future Development
 
-This portfolio will evolve as I continue developing my technical abilities, completing projects and exploring cybersecurity.
+I intend to expand this portfolio with practical projects in:
 
-My focus is on building practical experience in application security, cloud security and secure software engineering.
+- Application Security Testing
+- Cloud Infrastructure Security
+- Secure Software Development
+- Cryptography and Security Engineering
+
+---
 
 **Learn · Secure · Innovate.**
